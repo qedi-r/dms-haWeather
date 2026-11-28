@@ -13,5 +13,5 @@
         "url": "https://github.com/qedi-r/dms-haWeather",
         "command": "./fetch.py"
     },
-    "permissions": ["process", "network", "settings_read", "settings_write"]
+    "permissions": ["network", "settings_read", "settings_write"]
 }
