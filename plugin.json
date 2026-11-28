@@ -1,0 +1,17 @@
+{
+    "id": "haWeather",
+    "name": "Home Assistant Weather",
+    "description": "Weather provider backed by a Home Assistant weather entity, with optional direct sensors for current readings.",
+    "version": "1.2.0",
+    "author": "qedi",
+    "type": "widget",
+    "capabilities": ["weather-provider"],
+    "settings": "./HaWeatherSettings.qml",
+    "requires_dms": ">=2.1.0",
+    "weather": {
+        "name": "Home Assistant Weather",
+        "url": "https://github.com/qedi-r/dms-haWeather",
+        "command": "./fetch.py"
+    },
+    "permissions": ["process", "network", "settings_read", "settings_write"]
+}
