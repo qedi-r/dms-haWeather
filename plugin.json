@@ -3,7 +3,7 @@
     "name": "Home Assistant Weather",
     "description": "Weather provider backed by a Home Assistant weather entity, with optional direct sensors for current readings.",
     "version": "1.2.0",
-    "author": "qedi",
+    "author": "qedi-r",
     "type": "widget",
     "capabilities": ["weather-provider"],
     "settings": "./HaWeatherSettings.qml",
